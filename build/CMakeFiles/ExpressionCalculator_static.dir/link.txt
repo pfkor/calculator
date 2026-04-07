@@ -1,0 +1,2 @@
+/usr/bin/ar qc libExpressionCalculator_static.a CMakeFiles/ExpressionCalculator_static.dir/src/lexer.cpp.o CMakeFiles/ExpressionCalculator_static.dir/src/parser.cpp.o CMakeFiles/ExpressionCalculator_static.dir/src/ast.cpp.o CMakeFiles/ExpressionCalculator_static.dir/src/context.cpp.o
+/usr/bin/ranlib libExpressionCalculator_static.a

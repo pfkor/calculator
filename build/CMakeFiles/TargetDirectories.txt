@@ -1,0 +1,5 @@
+/home/platon/hse/programming/lab_03/parser/build/CMakeFiles/calculator.dir
+/home/platon/hse/programming/lab_03/parser/build/CMakeFiles/ExpressionCalculator_static.dir
+/home/platon/hse/programming/lab_03/parser/build/CMakeFiles/ExpressionCalculator_shared.dir
+/home/platon/hse/programming/lab_03/parser/build/CMakeFiles/edit_cache.dir
+/home/platon/hse/programming/lab_03/parser/build/CMakeFiles/rebuild_cache.dir

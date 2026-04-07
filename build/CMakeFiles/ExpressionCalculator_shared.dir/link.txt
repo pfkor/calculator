@@ -1,0 +1,1 @@
+/usr/bin/c++ -fPIC -O3 -DNDEBUG -shared -Wl,-soname,libExpressionCalculator.so.1 -o libExpressionCalculator.so.1.0.0 CMakeFiles/ExpressionCalculator_shared.dir/src/lexer.cpp.o CMakeFiles/ExpressionCalculator_shared.dir/src/parser.cpp.o CMakeFiles/ExpressionCalculator_shared.dir/src/ast.cpp.o CMakeFiles/ExpressionCalculator_shared.dir/src/context.cpp.o 

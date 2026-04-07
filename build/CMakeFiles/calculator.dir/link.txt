@@ -1,0 +1,1 @@
+/usr/bin/c++ -O3 -DNDEBUG CMakeFiles/calculator.dir/src/main.cpp.o CMakeFiles/calculator.dir/src/lexer.cpp.o CMakeFiles/calculator.dir/src/parser.cpp.o CMakeFiles/calculator.dir/src/ast.cpp.o CMakeFiles/calculator.dir/src/context.cpp.o -o calculator 
